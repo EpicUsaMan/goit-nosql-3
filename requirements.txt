@@ -1,0 +1,5 @@
+pandas
+kaggle
+python-dotenv
+tqdm
+neo4j
